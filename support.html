@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サポート | たびピン</title>
+<style>
+  body { font-family: -apple-system, "Hiragino Sans", sans-serif; line-height: 1.8; color: #1f2a2e; background: #F5FAFA; margin: 0; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.5rem; margin: 0 0 24px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; }
+  h3 { font-size: 1rem; margin: 20px 0 4px; }
+  p { margin: 0; }
+  form { margin-top: 12px; }
+  label { display: block; font-weight: 600; margin: 16px 0 4px; }
+  .note { font-weight: normal; color: #5b6b70; font-size: 0.85rem; }
+  input, select, textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 10px 12px; border: 1px solid #b9d3d4; border-radius: 10px; background: #fff; }
+  textarea { min-height: 160px; }
+  button { margin-top: 20px; font: inherit; font-weight: 600; color: #fff; background: #00868A; border: 0; border-radius: 22px; padding: 10px 28px; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<main>
+<h1>たびピン サポート</h1>
+<p>たびピンは、日常のお出かけから宿泊旅行までの計画、しおり、思い出の記録ができる iPhone アプリです。</p>
+
+<h2>よくある質問</h2>
+
+<h3>データはどこに保存されますか</h3>
+<p>お使いの iPhone の中にだけ保存されます。ログインや会員登録は必要ありません。</p>
+
+<h3>機種変更のときにデータを移せますか</h3>
+<p>設定のバックアップから書き出したファイルを、新しい端末のアプリで読み込むと復元できます。アプリを削除するとデータも消えるため、大切なデータはバックアップで保管してください。</p>
+
+<h3>地図の所要時間や経路は正確ですか</h3>
+<p>地図、経路、所要時間、距離は目安です。移動や予約の際は、最新の情報をご自身でご確認ください。</p>
+
+<h3>現在地を許可しないと使えませんか</h3>
+<p>現在地は地図に表示するときにだけ使います。許可しなくても、ほかの機能はそのまま使えます。</p>
+
+<h2 id="contact">お問い合わせ</h2>
+<p>不具合の報告、使い方の質問、ご要望は、こちらのフォームからお送りください。</p>
+<form action="https://formspree.io/f/mjgqaddg" method="POST">
+  <input type="hidden" name="_subject" value="たびピン お問い合わせ">
+  <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off">
+
+  <label for="kind">お問い合わせの種類</label>
+  <select id="kind" name="種類" required>
+    <option value="不具合の報告">不具合の報告</option>
+    <option value="使い方の質問">使い方の質問</option>
+    <option value="ご要望">ご要望</option>
+    <option value="その他">その他</option>
+  </select>
+
+  <label for="message">内容</label>
+  <textarea id="message" name="内容" required></textarea>
+
+  <label for="email">返信先のメールアドレス <span class="note">(任意。返信が必要な方のみ)</span></label>
+  <input id="email" type="email" name="email" autocomplete="email">
+
+  <label for="device">お使いの iPhone の機種と iOS のバージョン <span class="note">(任意)</span></label>
+  <input id="device" type="text" name="端末">
+
+  <label for="version">アプリのバージョン <span class="note">(任意。アプリの設定画面の一番下に表示されます)</span></label>
+  <input id="version" type="text" name="アプリのバージョン">
+
+  <p class="note" style="margin-top:16px">予約番号、電話番号、住所などの個人情報は書かないでください。送信した内容の扱いは<a href="privacy-policy.html">プライバシーポリシー</a>をご覧ください。</p>
+  <button type="submit">送信する</button>
+</form>
+
+<h2>プライバシーポリシー</h2>
+<p><a href="privacy-policy.html">プライバシーポリシーはこちら</a></p>
+</main>
+</body>
+</html>
